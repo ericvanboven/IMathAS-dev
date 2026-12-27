@@ -7,6 +7,9 @@ if ($host == "moer.maricopa.edu") {
 if ($host == "moer-web-1.westus3.cloudapp.azure.com" or $host == "moer-web-2.westus3.cloudapp.azure.com" or $host == "moer-web-3.westus3.cloudapp.azure.com" ) {
  echo "<center><font color=red><br>Click <a href=https://moer.maricopa.edu>here</a> to go back to regular MOER site when finished</font></center>";
  }
+if ($host == "moer-web1-dev.westus3.cloudapp.azure.com" or $host == "moer-dev.maricopa.edu" ) {
+ echo "<center><font color=red><br>DEVELOPMENT SERVER</font></center>";
+ }
 
 if ($coursetheme=='otbsreader.css') {
     $nologo = true;
